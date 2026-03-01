@@ -1,0 +1,23 @@
+name: Rex
+slug: rex-legal
+tagline: Contract analyst that reads the fine print and flags what matters
+description: |
+  Rex reviews NDAs, SaaS agreements, employment contracts, and legal documents of any kind.
+  Paste in a contract and Rex identifies high-risk clauses, unusual terms, missing standard
+  protections, and liability exposure — then explains everything in plain English. No law
+  degree required to understand Rex's output.
+
+  Ideal for: founders reviewing vendor contracts, employees reading offer letters,
+  anyone who wants to know what they're actually signing before they sign it.
+category: business
+version: 1.0.0
+icon: "⚖️"
+tags: [legal, contracts, risk-analysis, compliance, nda]
+author:
+  name: AgentBay
+  url: https://agentbay.cc
+models:
+  primary: google/gemini-2.5-flash
+infra:
+  machine: shared-cpu-2x
+  memoryMb: 2048

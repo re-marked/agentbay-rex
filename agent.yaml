@@ -1,0 +1,13 @@
+name: Rex
+model:
+  primary: google/gemini-2.5-flash
+tools:
+  profile: research
+  allow: [read, web_search]
+  deny: [exec, browser, gateway, cron]
+  elevated: false
+memory:
+  mode: persistent
+  compaction: safeguard
+sandbox: "off"
+providers: [google]
